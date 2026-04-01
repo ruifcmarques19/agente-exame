@@ -1,0 +1,17 @@
+{
+  "name": "agente-exame",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
+    "pdfjs-dist": "latest",
+    "tesseract.js": "latest"
+  }
+}
